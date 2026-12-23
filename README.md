@@ -27,6 +27,11 @@ profiles with their security settings and passwords, exports any selection, impo
 - Command line mode for scripts and deployment
 - 64-bit Windows 10 and 11 (Windows 7/8.1 should work as well, but are not tested)
 
+![WLANTool main window](docs/screenshots/main_en.png)
+
+*Main window with the export options. The same window with the German user interface:
+[main_de.png](docs/screenshots/main_de.png).*
+
 ## Features
 
 ### Saved profiles / Export
